@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# личные данные: фото, векторы лиц и имена
+backup/
+photos/
+# модели докачивает download-models.bat
+public/models/

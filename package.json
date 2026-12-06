@@ -1,0 +1,9 @@
+{
+  "name": "webai-photo-search",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^20.19.0 || >=22.12.0" },
+  "scripts": { "start": "vite --open", "index": "node index-photos.mjs" },
+  "dependencies": { "@huggingface/transformers": "4.3.2", "onnxruntime-node": "1.30.0", "sharp": "^0.35.4" },
+  "devDependencies": { "vite": "^8.4.1" }
+}

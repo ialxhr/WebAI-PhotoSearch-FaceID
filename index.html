@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebAI Photo Search</title>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>📸 WebAI Photo Search</h1>
+            <p>Локальный поиск по архиву фотографий</p>
+        </header>
+
+        <main>
+            <section class="toolbar">
+<button id="loadDatabase">
+    🗄️ Открыть папку индекса (backup)
+</button>
+
+<button id="refreshDatabase">
+    🔄 Обновить индекс
+</button>
+<label class="folder-button">
+                    📂 Выбрать папку с фотографиями
+                    <input
+                        id="folderInput"
+                        type="file"
+                        webkitdirectory
+                        directory
+                        multiple
+                        accept="image/*"
+                    >
+                </label>
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Опишите фото и нажмите Enter"
+                >
+
+                <select id="formatFilter">
+                    <option value="all">Все форматы</option>
+                    <option value="jpg">JPG / JPEG</option>
+                    <option value="png">PNG</option>
+                    <option value="webp">WEBP</option>
+                    <option value="gif">GIF</option>
+                </select>
+            </section>
+
+            <section class="statistics">
+                <span id="status">Откройте папку backup, затем папку с фото</span>
+                <span id="counter">Найдено: 0</span>
+<span id="databaseStatus">Индекс не открыт</span>
+            </section>
+
+            <section id="gallery" class="gallery"></section>
+        </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
